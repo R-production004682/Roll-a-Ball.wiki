@@ -8,6 +8,9 @@ Unity のボタンからゲームを公開し、Discord にプレイ URL を知�
 3. **サーバー設定 → ロール → roll-a-ball** で、**誰でもこのロールにメンションできる**を有効にします。通知を受ける人に、このロールを付けます。
 4. PowerShell を開き、Unity で開いているプロジェクトの `Tools` フォルダーがある場所へ移動します。次は、この PC での例です。
 
+※ Web Build Support の入れ方 : https://earth-shop.net/install-webgl-build-support/
+
+
 ```powershell
 Set-Location -LiteralPath 'C:\UnityGames\Roll-a-Ball'
 gh auth login --hostname github.com --git-protocol https --web
