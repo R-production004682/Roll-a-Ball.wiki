@@ -2,7 +2,7 @@ Unity のボタンからゲームを公開し、Discord にプレイ URL を知�
 
 ## 最初の一度だけ
 
-1. Unity Hub で、Unity **6000.3.20f1** に **Web Build Support** を追加します。[GitHub CLI](https://cli.github.com/) もインストールします。
+1. Unity Hub で、Unity **6000.3.20f1** に **Web Build Support** を追加し、Unity を一度閉じて開き直します。[GitHub CLI](https://cli.github.com/) もインストールします。
 2. Discord の **サーバー設定 → 連携サービス → Webhook** で、通知先チャンネルの **Webhook URL をコピー**します。
 3. **サーバー設定 → ロール → roll-a-ball** で、**誰でもこのロールにメンションできる**を有効にします。通知を受ける人に、このロールを付けます。
 4. PowerShell を開き、Unity で開いているプロジェクトの `Tools` フォルダーがある場所へ移動します。次は、この PC での例です。
@@ -40,3 +40,9 @@ Windows 版も確認する場合は、**Tools → Roll-a-Ball → Build Windows*
 **「公開スクリプトまたは Discord Webhook 設定がありません」**と出たら、Unity で開いているプロジェクトと同じ場所で、上の `-ConfigureWebhook` コマンドを実行してください。
 
 Webhook の設定は PC・Windows ユーザー・プロジェクトの場所ごとに必要です。別の場所にコピーしたプロジェクトでは、もう一度登録します。
+
+## WebGL がサポートされていないと表示されたとき
+
+**Build target 'WebGL' not supported** と出たら、シーンを保存して Unity を閉じ、開き直してください。モジュールを追加した後は再起動が必要です。その後、**WebGL ビルド・公開・通知**をもう一度押します。
+
+Console にこのエラーが残っている場合、ビルドの完了表示だけでは成功と判断できません。
