@@ -12,8 +12,8 @@ Set-Location -LiteralPath 'C:\UnityGames\Roll-a-Ball'
 gh auth login --hostname github.com --git-protocol https --web
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Tools\PublishWebGL.ps1 -ConfigureWebhook
 ```
+<img width="1102" height="408" alt="image" src="https://github.com/user-attachments/assets/a1541fbb-a129-4203-8600-de6cef9d4bc0" />
 
-https://discord.com/api/webhooks/1558403332928831521/rkehfiwvPEmq-4gKqWmEYmIS5sVd_hAsLRCdgc30yqL1Z8VlD4jLT9pergY2hZ0pbTK2
 
 ブラウザーで GitHub にログインします。最後のコマンドで入力待ちになったら、コピーした Webhook URL を貼り付けて Enter を押します。**「暗号化保存しました」**と出たら登録完了です。すでに GitHub CLI にログインしている場合、`gh auth login` は省略できます。
 
