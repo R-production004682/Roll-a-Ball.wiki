@@ -11,7 +11,7 @@ Unity のボタンからゲームを公開し、Discord にプレイ URL を知�
 
 
 ```powershell
-Set-Location -LiteralPath 'C:\UnityGames\Roll-a-Ball'
+Set-Location -LiteralPath 'C:\UnityGames\Roll-a-Ball'（または、cd C:\UnityGames\Roll-a-Ball）
 gh auth login --hostname github.com --git-protocol https --web
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Tools\PublishWebGL.ps1 -ConfigureWebhook
 ```
