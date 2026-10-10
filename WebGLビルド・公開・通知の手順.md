@@ -3,12 +3,11 @@ Unity のボタンからゲームを公開し、Discord にプレイ URL を知�
 ## 最初の一度だけ
 
 1. Unity Hub で、Unity **6000.3.20f1** に **Web Build Support** を追加し、Unity を一度閉じて開き直します。
+※ Web Build Support の入れ方 : https://earth-shop.net/install-webgl-build-support/
 [GitHub CLI](https://cli.github.com/) もインストールします。
 2. Discord の **サーバー設定 → 連携サービス → Webhook** で、通知先チャンネルの **Webhook URL をコピー**します。
 3. **サーバー設定 → ロール → roll-a-ball** で、**誰でもこのロールにメンションできる**を有効にします。通知を受ける人に、このロールを付けます。
 4. PowerShell を開き、Unity で開いているプロジェクトの `Tools` フォルダーがある場所へ移動します。次は、この PC での例です。
-
-※ Web Build Support の入れ方 : https://earth-shop.net/install-webgl-build-support/
 
 
 ```powershell
